@@ -1,0 +1,62 @@
+{
+  "id": "/",
+  "name": "HIGHTECHDIGITAL — Website & App",
+  "short_name": "HIGHTECHDIGITAL",
+  "description": "Website, aplikasi dan sistem digital yang mudah digunakan, dibina mengikut keperluan sebenar bisnes anda.",
+  "lang": "ms",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0b180f",
+  "theme_color": "#101812",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Pakej harga",
+      "short_name": "Harga",
+      "url": "/pricing",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Hubungi kami",
+      "short_name": "Hubungi",
+      "url": "/#hubungi",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
