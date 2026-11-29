@@ -1,7 +1,7 @@
 /* HIGHTECHDIGITAL service worker
  * Naikkan VERSION setiap kali deploy supaya cache lama dibuang.
  */
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = `htd-${VERSION}`;
 
 const CORE_ASSETS = [
@@ -13,7 +13,7 @@ const CORE_ASSETS = [
   "/icons/icon-maskable-512.png",
   "/icons/apple-touch-icon.png",
   "/icons/favicon.ico",
-  "/LOGO_HIGHTECHDIGITAL-BUCU_BULAT-removebg-preview.png",
+  "/logo-hightechdigital.webp",
 ];
 
 self.addEventListener("install", (event) => {

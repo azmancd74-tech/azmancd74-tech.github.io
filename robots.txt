@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azmancd74-tech.github.io/sitemap.xml
