@@ -1,7 +1,7 @@
 /* HIGHTECHDIGITAL service worker
  * Naikkan VERSION setiap kali deploy supaya cache lama dibuang.
  */
-const VERSION = "v10";
+const VERSION = "v11";
 const CACHE = `htd-${VERSION}`;
 
 const CORE_ASSETS = [
