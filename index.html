@@ -4,6 +4,33 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#101812" />
+    <script>
+      /*
+       * Mod paparan (day/night) — dijalankan sebelum cat pertama supaya tiada
+       * kilat tema yang salah (FOUC). Pilihan yang sama dibaca semula oleh
+       * src/lib/theme.js dalam React. Nilai: "auto" | "light" | "dark".
+       */
+      (function () {
+        try {
+          var KEY = "htd-theme";
+          var mode = window.localStorage.getItem(KEY);
+          if (mode !== "light" && mode !== "dark" && mode !== "auto") mode = "auto";
+          var dark =
+            mode === "dark" ||
+            (mode === "auto" &&
+              window.matchMedia &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches);
+          var theme = dark ? "dark" : "light";
+          var root = document.documentElement;
+          root.setAttribute("data-theme", theme);
+          root.setAttribute("data-theme-mode", mode);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", dark ? "#0b140e" : "#f7f6ef");
+        } catch (error) {
+          /* localStorage disekat: kekalkan tema lalai. */
+        }
+      })();
+    </script>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" href="/icons/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
@@ -72,8 +99,8 @@
         "publisher": { "@id": "https://hightechdigital.my/#organization" }
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-BHeK1ZNa.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DRa8Xnaq.css">
+    <script type="module" crossorigin src="/assets/index-CNOko_BR.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DJ_fMI8C.css">
       <link rel="alternate" hreflang="ms" href="https://hightechdigital.my/" />
     <link rel="alternate" hreflang="en" href="https://hightechdigital.my/en/" />
     <link rel="alternate" hreflang="zh-Hans" href="https://hightechdigital.my/zh/" />

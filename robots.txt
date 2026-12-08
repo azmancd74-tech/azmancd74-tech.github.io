@@ -1,4 +1,22 @@
+# robots.txt - hightechdigital.my
+#
+# Fail ini statik (frontend/public/robots.txt) dan disalin apa adanya ke akar
+# laman semasa build. Ia satu-satunya arahan crawl; tiada penjana dinamik.
+#
+# Semua halaman awam dibenarkan: / /pricing/ /careers/ /privacy/ /terms/ dan
+# empat halaman perkhidmatan (/web-design/ /app-development/ /ecommerce/
+# /booking-system/), dalam empat bahasa (ms di akar, /en/ /zh/ /yue/).
+#
+# /admin ialah panel dalaman (permohonan kerja), bukan halaman awam. Ia
+# dilarang di sini DAN menghantar `noindex` dalam HTML yang dijana oleh
+# scripts/prerender-routes.mjs, serta tidak dimasukkan ke sitemap.xml.
+# Dua lapisan ini disengajakan: `Disallow` menghalang crawl, `noindex`
+# menghalang pengindeksan. Untuk halaman peribadi, jawapannya "tidak" pada
+# kedua-duanya.
+
 User-agent: *
 Allow: /
+
+Disallow: /admin
 
 Sitemap: https://hightechdigital.my/sitemap.xml
